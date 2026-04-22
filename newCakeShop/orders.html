@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>艺术蛋糕坊 - 我的订单</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#7d562d",
+                        "on-background": "#1c1c18",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "surface-variant": "#e5e2db",
+                        "primary-fixed-dim": "#f0bd8b",
+                        "on-primary-fixed-variant": "#623f18",
+                        "surface-container-high": "#ebe8e1",
+                        "on-secondary-fixed-variant": "#474744",
+                        "tertiary-container": "#aeacac",
+                        "surface-bright": "#fcf9f2",
+                        "outline": "#82756a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "tertiary": "#5f5e5e",
+                        "background": "#fcf9f2",
+                        "secondary": "#5e5e5c",
+                        "surface-container": "#f1eee7",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#f0bd8b",
+                        "surface-container-low": "#f6f3ec",
+                        "on-secondary-container": "#636360",
+                        "secondary-fixed-dim": "#c8c6c3",
+                        "primary-fixed": "#ffdcbd",
+                        "tertiary-fixed": "#e4e2e1",
+                        "surface-container-highest": "#e5e2db",
+                        "inverse-surface": "#31312c",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "outline-variant": "#d4c4b7",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f3f0e9",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1c1c18",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#414040",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#e1dfdc",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#50453b",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#2c1600",
+                        "on-primary-container": "#5b3912",
+                        "primary-container": "#d4a373",
+                        "surface-tint": "#7d562d",
+                        "surface-dim": "#dcdad3",
+                        "surface": "#fcf9f2",
+                        "secondary-fixed": "#e4e2de"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-padding": "128px",
+                        "unit": "8px",
+                        "margin-edge": "64px",
+                        "container-max": "1200px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Work Sans"],
+                        "body-md": ["Work Sans"],
+                        "headline-sm": ["Noto Serif"],
+                        "display-lg": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "label-sm": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "1.8", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        /* Ambient shadows and tonal depth as per DESIGN.md */
+        .ambient-shadow { box-shadow: 0 8px 40px rgba(28,28,24,0.05); }
+        .hairline-border { border: 0.5px solid theme('colors.surface-variant'); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md">
+
+<!-- TopAppBar -->
+<header class="bg-[#F4F1EA] dark:bg-stone-900 docked full-width top-0 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800 hairline-divider-bottom shadow-none z-50 sticky">
+    <div class="flex justify-between items-center px-12 h-20 w-full max-w-[1440px] mx-auto">
+        <!-- Navigation Links (Left) -->
+        <nav class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm uppercase">
+            <a class="text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70" href="#">品牌故事</a>
+            <a class="text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70" href="#">蛋糕商城</a>
+            <a class="text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70" href="#">关于我们</a>
+            <a class="text-[#D4A373] border-b border-[#D4A373] pb-1 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70" href="#">个人中心</a>
+        </nav>
+        
+        <!-- Brand Logo (Center) -->
+        <div class="text-2xl font-serif font-light text-stone-800 dark:text-stone-100 tracking-[0.2em] cursor-pointer">
+            艺术蛋糕坊
+        </div>
+        
+        <!-- Trailing Icons (Right) -->
+        <div class="flex gap-4 items-center">
+            <button class="text-stone-500 hover:text-[#D4A373] transition-colors duration-500">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+            </button>
+            <button class="text-stone-500 hover:text-[#D4A373] transition-colors duration-500">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+            </button>
+            <button class="text-[#D4A373] hover:text-primary transition-colors duration-500 ml-2">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-edge pt-32 pb-section-padding flex flex-col md:flex-row gap-12">
+    
+    <!-- Sidebar Navigation (User Center) -->
+    <aside class="w-full md:w-64 flex-shrink-0">
+        <h2 class="font-headline-sm text-headline-sm text-on-background mb-8 tracking-widest uppercase">个人中心</h2>
+        <nav class="flex flex-col gap-4 font-body-md text-on-surface-variant">
+            <a href="#" class="pb-2 hairline-border border-b-transparent hover:text-primary transition-colors hover:border-b-surface-variant flex justify-between items-center group">
+                <span>个人资料</span>
+                <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+            </a>
+            <a href="#" class="pb-2 border-b-[0.5px] border-primary text-primary font-medium flex justify-between items-center group">
+                <span>我的订单</span>
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+            <a href="#" class="pb-2 hairline-border border-b-transparent hover:text-primary transition-colors hover:border-b-surface-variant flex justify-between items-center group">
+                <span>收货地址</span>
+                <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+            </a>
+            <a href="#" class="pb-2 hairline-border border-b-transparent hover:text-primary transition-colors hover:border-b-surface-variant flex justify-between items-center group mt-4 text-error">
+                <span>退出登录</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Orders Content -->
+    <section class="flex-grow">
+        <div class="flex justify-between items-end mb-10 border-b-[0.5px] border-surface-variant pb-6">
+            <h1 class="font-display-lg text-4xl text-on-background">我的订单</h1>
+            
+            <!-- Order Filters -->
+            <div class="flex gap-6 font-label-sm uppercase tracking-widest text-on-surface-variant">
+                <button class="text-primary border-b border-primary pb-1">全部</button>
+                <button class="hover:text-primary transition-colors pb-1">待付款</button>
+                <button class="hover:text-primary transition-colors pb-1">待配送</button>
+                <button class="hover:text-primary transition-colors pb-1">已完成</button>
+            </div>
+        </div>
+
+        <!-- Orders List -->
+        <div class="flex flex-col gap-8">
+            
+            <!-- Order Item 1 (Processing) -->
+            <article class="bg-surface ambient-shadow rounded-DEFAULT overflow-hidden p-8 flex flex-col gap-6">
+                <!-- Order Header -->
+                <div class="flex justify-between items-center border-b-[0.5px] border-surface-variant pb-4">
+                    <div class="flex gap-8 text-on-surface-variant font-label-sm tracking-widest">
+                        <div>
+                            <span class="block text-xs uppercase mb-1">订单日期</span>
+                            <span class="text-on-background">2026年4月22日</span>
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase mb-1">订单编号</span>
+                            <span class="text-on-background font-mono">ORD-20260422-001</span>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <span class="inline-block px-3 py-1 bg-surface-container-high text-on-surface rounded-DEFAULT font-label-sm tracking-widest">制作中</span>
+                    </div>
+                </div>
+
+                <!-- Order Products -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-center gap-6">
+                        <div class="w-24 h-24 bg-surface-container-low rounded-DEFAULT overflow-hidden flex-shrink-0">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6RDpkK2rN2lIsIJJheBr0bjAM61XH4rqCiwl2IzSjEbW3sxkZIFkUnmacogFuJmLYhemTiFyJiQ68f1G8_y8tH6AIKY4lB5EaOC0Q8UA6a9k0t6aATEOu8rxerrPr9pH7EfZYK_nuywUrGFSyNow3RSbU0RnelBoiLV7i9i2DDK_R7oQ4FoUc-P4uCw8Mf2QZ9iySey79y-OybQNVBRU3AcBYxQ32BjfdCGoaXHd56xONWvufOfI5hvtlwujEyc3cT5MdcjFKnQw" alt="黑森林协奏曲" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-headline-sm text-lg text-on-background mb-1">黑森林协奏曲</h3>
+                            <p class="text-on-surface-variant text-sm">规格: 6英寸 / 随心配件: 蜡烛, 餐具</p>
+                        </div>
+                        <div class="text-right min-w-[100px]">
+                            <p class="text-on-background">¥ 398</p>
+                            <p class="text-on-surface-variant text-sm">x 1</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Footer -->
+                <div class="flex justify-between items-center pt-6 border-t-[0.5px] border-surface-variant">
+                    <p class="text-on-surface-variant">共 1 件商品，总计: <span class="text-primary font-headline-sm text-xl ml-2">¥ 398</span></p>
+                    <div class="flex gap-4">
+                        <button class="px-6 py-2 bg-transparent text-outline font-label-sm tracking-widest uppercase border border-outline hover:bg-surface-variant transition-colors rounded-DEFAULT">取消订单</button>
+                        <button class="px-6 py-2 bg-primary text-on-primary font-label-sm tracking-widest uppercase hover:bg-surface-tint transition-colors rounded-DEFAULT">查看详情</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Order Item 2 (Completed) -->
+            <article class="bg-surface ambient-shadow rounded-DEFAULT overflow-hidden p-8 flex flex-col gap-6">
+                <!-- Order Header -->
+                <div class="flex justify-between items-center border-b-[0.5px] border-surface-variant pb-4">
+                    <div class="flex gap-8 text-on-surface-variant font-label-sm tracking-widest">
+                        <div>
+                            <span class="block text-xs uppercase mb-1">订单日期</span>
+                            <span class="text-on-background">2026年4月15日</span>
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase mb-1">订单编号</span>
+                            <span class="text-on-background font-mono">ORD-20260415-089</span>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <span class="inline-block px-3 py-1 bg-surface-container text-on-surface-variant rounded-DEFAULT font-label-sm tracking-widest">已完成</span>
+                    </div>
+                </div>
+
+                <!-- Order Products -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-center gap-6">
+                        <div class="w-24 h-24 bg-surface-container-low rounded-DEFAULT overflow-hidden flex-shrink-0">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRf0C5G75bdolFru_LhY1UBzcdtbHHklhRkP96okPpn7fDVZQGzzzLi7akumiat2_nlhFVOY5AZd0gR1K5jGCa8Ty8zc-IL4SM9kGPrfrAYlSwNHI0nJxPcy5vjFYbl378Rh1-IA8912J7yZwi-ghktmYgH9_5laf-dzYj_48Acnc5yQQ3WioLWtSzyO6HnbJyaRP2q0bWm-SQUFiQjDMcw3SRl-ufCTV4Lwv-ZHp2kcoPdmIUTs5D_gKep5Dxz6qVOmOhVA8JL-E" alt="纯白初雪" class="w-full h-full object-cover grayscale opacity-80">
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-headline-sm text-lg text-on-background mb-1">纯白初雪</h3>
+                            <p class="text-on-surface-variant text-sm">规格: 8英寸 / 附加留言: 生日快乐</p>
+                        </div>
+                        <div class="text-right min-w-[100px]">
+                            <p class="text-on-background">¥ 458</p>
+                            <p class="text-on-surface-variant text-sm">x 1</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Footer -->
+                <div class="flex justify-between items-center pt-6 border-t-[0.5px] border-surface-variant">
+                    <p class="text-on-surface-variant">共 1 件商品，总计: <span class="text-primary font-headline-sm text-xl ml-2">¥ 458</span></p>
+                    <div class="flex gap-4">
+                        <button class="px-6 py-2 bg-transparent text-outline font-label-sm tracking-widest uppercase border border-outline hover:bg-surface-variant transition-colors rounded-DEFAULT">再次购买</button>
+                        <button class="px-6 py-2 bg-surface-container text-on-surface font-label-sm tracking-widest uppercase hover:bg-surface-variant transition-colors rounded-DEFAULT">查看详情</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+        
+        <!-- Pagination (Minimalist style) -->
+        <div class="mt-16 flex justify-center gap-2 font-label-sm">
+            <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:bg-surface-variant transition-colors disabled:opacity-50" disabled>
+                <span class="material-symbols-outlined text-sm">chevron_left</span>
+            </button>
+            <button class="w-8 h-8 rounded-full flex items-center justify-center bg-primary text-on-primary">1</button>
+            <button class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-variant transition-colors">2</button>
+            <button class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-variant transition-colors">3</button>
+            <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:bg-surface-variant transition-colors">
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+            </button>
+        </div>
+
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#F4F1EA] dark:bg-stone-950 w-full py-32 mt-32 border-t-[0.5px] border-[#E5E2D9] dark:border-stone-800 flat border-t-[0.5px] border-[#E5E2D9]">
+    <div class="flex flex-col items-center justify-center gap-8 px-4 text-center max-w-[1440px] mx-auto">
+        <nav class="flex gap-6 font-serif text-[12px] tracking-loose text-stone-400 dark:text-stone-500">
+            <a class="hover:text-stone-800 dark:hover:text-stone-100 transition-all ease-out duration-300 text-stone-400 dark:text-stone-600" href="#">配送政策</a>
+            <a class="hover:text-stone-800 dark:hover:text-stone-100 transition-all ease-out duration-300 text-stone-400 dark:text-stone-600" href="#">退换说明</a>
+            <a class="hover:text-stone-800 dark:hover:text-stone-100 transition-all ease-out duration-300 text-stone-400 dark:text-stone-600" href="#">隐私条款</a>
+            <a class="hover:text-stone-800 dark:hover:text-stone-100 transition-all ease-out duration-300 text-stone-400 dark:text-stone-600" href="#">加入我们</a>
+        </nav>
+        <p class="font-serif text-[12px] tracking-loose text-stone-400 dark:text-stone-500">© 2026 艺术蛋糕坊. 精致工艺, 匠心呈现.</p>
+    </div>
+</footer>
+
+</body>
+</html>

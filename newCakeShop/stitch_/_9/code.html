@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>L'Art de Gâteau - 用户中心</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;1,400&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#d4c4b7",
+                    "on-surface": "#1c1c18",
+                    "surface-variant": "#e5e2db",
+                    "surface-container": "#f1eee7",
+                    "tertiary-container": "#aeacac",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#5f5e5e",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#e1dfdc",
+                    "surface-dim": "#dcdad3",
+                    "outline": "#82756a",
+                    "primary-fixed-dim": "#f0bd8b",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#636360",
+                    "on-secondary-fixed-variant": "#474744",
+                    "surface-bright": "#fcf9f2",
+                    "on-primary-fixed-variant": "#623f18",
+                    "surface-container-high": "#ebe8e1",
+                    "secondary-fixed": "#e4e2de",
+                    "primary-fixed": "#ffdcbd",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "tertiary-fixed": "#e4e2e1",
+                    "secondary": "#5e5e5c",
+                    "on-primary-fixed": "#2c1600",
+                    "inverse-primary": "#f0bd8b",
+                    "surface-container-low": "#f6f3ec",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1c1c18",
+                    "inverse-on-surface": "#f3f0e9",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "primary-container": "#d4a373",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-secondary-fixed": "#1b1c1a",
+                    "primary": "#7d562d",
+                    "secondary-fixed-dim": "#c8c6c3",
+                    "background": "#fcf9f2",
+                    "inverse-surface": "#31312c",
+                    "on-surface-variant": "#50453b",
+                    "surface-container-highest": "#e5e2db",
+                    "surface": "#fcf9f2",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#7d562d",
+                    "on-primary-container": "#5b3912",
+                    "on-tertiary-container": "#414040"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "32px",
+                    "margin-edge": "64px",
+                    "section-padding": "128px",
+                    "unit": "8px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Noto Serif"
+                    ],
+                    "body-lg": [
+                            "Work Sans"
+                    ],
+                    "headline-sm": [
+                            "Noto Serif"
+                    ],
+                    "body-md": [
+                            "Work Sans"
+                    ],
+                    "label-sm": [
+                            "Work Sans"
+                    ],
+                    "display-lg": [
+                            "Noto Serif"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.8",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-sm": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950/90 backdrop-blur-md border-b-[0.5px] border-stone-200 dark:border-stone-800 shadow-[0_4px_40px_-15px_rgba(212,163,115,0.08)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-12 py-8">
+<div class="text-2xl font-serif italic text-stone-900 dark:text-stone-50 font-display-lg text-display-lg">
+                L'Art de Gâteau
+            </div>
+<div class="hidden md:flex gap-8 font-serif tracking-wider text-sm uppercase">
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 font-label-sm text-label-sm" href="#">精选系列</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 font-label-sm text-label-sm" href="#">法式经典</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 font-label-sm text-label-sm" href="#">品牌美学</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 font-label-sm text-label-sm" href="#">预订服务</a>
+</div>
+<div class="flex items-center gap-6 text-[#D4A373]">
+<button aria-label="shopping_bag" class="hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<button aria-label="account_circle" class="text-[#D4A373] border-b border-[#D4A373] pb-1 hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow max-w-[1200px] w-full mx-auto px-gutter py-section-padding space-y-section-padding">
+<!-- User Profile Header -->
+<header class="flex flex-col md:flex-row items-center md:items-start gap-12 text-center md:text-left border-b-[0.5px] border-surface-variant pb-16">
+<div class="w-32 h-32 rounded-full overflow-hidden shrink-0 border-[0.5px] border-surface-variant shadow-[0_8px_40px_-10px_rgba(28,28,24,0.05)] bg-surface-container-high">
+<img alt="User Profile Image" class="w-full h-full object-cover" data-alt="close-up portrait of an elegant woman with soft natural lighting and neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwG4nHwVKhbdNBMLVkTyNjL2XdwdVZFRpBCCxx2-1fDm4Odl3TjxVSY1j4hPos8WFFRJ-rIYhHBhm2jxUBuls5hNasGl-CHWcb8cHBAVHUQqgslKN3eVnR_xV1WRWo2uMQjNQxscNv9qltOidBmXpORAEUABx4Uh-awBo7bPRqWkY1ObPs2b8ngPfLQt-v5faQSdZNMHaJCj2YBJOUT3Bc8fJOxv4DXBNnNyFmo-8ri7kPo38MDWpzpaZQ04kgUPbeb8wQ9JaNJ4Y"/>
+</div>
+<div class="space-y-4">
+<h1 class="font-display-lg text-display-lg text-on-background">欢迎，Emily Chen</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    L'Art de Gâteau 会员。<br/>品味非凡，追求极致甜点艺术。
+                </p>
+<div class="flex items-center justify-center md:justify-start gap-4 pt-4">
+<span class="bg-surface-container px-4 py-2 rounded font-label-sm text-label-sm text-on-surface">黑金会员</span>
+<span class="font-body-md text-body-md text-on-surface-variant">积分: 2,450</span>
+</div>
+</div>
+</header>
+<!-- Gallery Section: My Orders (我的订单) -->
+<section class="space-y-12">
+<div class="flex items-end justify-between border-b-[0.5px] border-surface-variant pb-4">
+<h2 class="font-headline-md text-headline-md text-on-background">我的订单</h2>
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors uppercase tracking-[0.2em]" href="#">查看全部</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Order Card 1 -->
+<div class="group bg-surface-bright p-8 shadow-[0_8px_40px_-15px_rgba(28,28,24,0.04)] transition-all duration-500 hover:shadow-[0_12px_50px_-15px_rgba(28,28,24,0.08)] flex flex-col sm:flex-row gap-8">
+<div class="w-full sm:w-40 aspect-square overflow-hidden bg-surface-container-high">
+<img alt="Chocolate Hazelnut Tart" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="artisan chocolate hazelnut tart on a dark minimalist plate with dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu6PEqcXdN9dermlzxCD15kuTDcX_N3lgZi5pLsE3NNNvha4s3R5m0tPlSNUG5nd4-fB_P7KeoUNyZZO-EK-qAqC-J0caTO53KkKb4qwgFKwK4YctFo_sAJ_yQCKC7MqEIZDIjZkxwuOG9U6JrIYtgQzM8CyrS8DnJI2FQbEe6VDcYpgxN2xWYQ3d6DXZ3MHCDnISbaL1u2HVWsua8LVkqZhA8rMQ3pqZJmk2fo_g2qAjRDpEsuCdp9A5NNiEfoCzt4YeUFbwbSkQ"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-background">黑巧榛果慕斯塔</h3>
+<span class="font-label-sm text-label-sm text-primary tracking-widest">已完成</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">订单号: #LAG-202405-082</p>
+<p class="font-body-md text-body-md text-on-surface-variant">日期: 2024.05.12</p>
+</div>
+<div class="pt-6 mt-auto">
+<p class="font-body-lg text-body-lg text-on-background font-medium">¥ 680</p>
+</div>
+</div>
+</div>
+<!-- Order Card 2 -->
+<div class="group bg-surface-bright p-8 shadow-[0_8px_40px_-15px_rgba(28,28,24,0.04)] transition-all duration-500 hover:shadow-[0_12px_50px_-15px_rgba(28,28,24,0.08)] flex flex-col sm:flex-row gap-8">
+<div class="w-full sm:w-40 aspect-square overflow-hidden bg-surface-container-high">
+<img alt="Vanilla Raspberry Entremet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="elegant vanilla raspberry entremet cake with mirror glaze on a white marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh4t8lLTi4Accj9j1dmWx9kjvrNxAQWka2WHluvWf7B3cDg0sQ6lF9Ctgk-D4qh74jm9oW8651xNze_tl-S2SRTwK0Qh1FEwcoyiepMEFsSwYoUws2e3CQwKfGILW3zN2IUOK2jgbHxJ3BrlFhTq4qFgUCMIjXBHgFgqTGkZ_Xf9LTrJ-ZTZUPw7EQVFveMarJ4eklJLh9KbmGm7thXVESljuoYshZRnAPXcptq4I2WJbNKxVgAgyUjWEc_VYzhPJFx2jST7zMh2c"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-background">香草覆盆子凝脂</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">制作中</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">订单号: #LAG-202406-015</p>
+<p class="font-body-md text-body-md text-on-surface-variant">日期: 2024.06.02</p>
+</div>
+<div class="pt-6 mt-auto">
+<p class="font-body-lg text-body-lg text-on-background font-medium">¥ 820</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section: Favorites (我的收藏) -->
+<section class="space-y-12">
+<div class="flex items-end justify-between border-b-[0.5px] border-surface-variant pb-4">
+<h2 class="font-headline-md text-headline-md text-on-background">我的收藏</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Favorite Item 1 -->
+<div class="group relative bg-surface-container-lowest aspect-[3/4] overflow-hidden flex flex-col">
+<div class="absolute top-4 right-4 z-10 text-primary bg-surface-container-lowest/80 p-2 rounded-full backdrop-blur-sm shadow-sm cursor-pointer hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="h-[70%] w-full overflow-hidden bg-surface-container-high">
+<img alt="Matcha Opera Cake" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="layered matcha opera cake slice minimalist presentation on a ceramic plate soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhsyTQicgDC1UxHtGUuMV38A-49ithILW81HKVMR_CDVZcXsU0zzJPz5J0Yv1wbpoVaRBXKOqcJgDon4aCNZuOwRNPYQtRNIR2shcNLXxEszN4BrY959gBh63fHJTnqYGKK2Xvbsq0bTMxt33ZRBRHF78CW3QGFi8cLzzAVMmiNP_pATOQHwqeTn7wn_VxcmWiy64hDBYTL_SFp-uXYg4K6G8siFtEKFFbeZ4V4woLAxrzxi3GFg0FJZHKKGCohxh5Mr1MzOqpEjo"/>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between bg-surface-bright">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.2em] mb-2 block">春季限定</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background">京都宇治抹茶歌剧院</h3>
+</div>
+<p class="font-body-lg text-body-lg text-on-background mt-4">¥ 450</p>
+</div>
+</div>
+<!-- Favorite Item 2 -->
+<div class="group relative bg-surface-container-lowest aspect-[3/4] overflow-hidden flex flex-col">
+<div class="absolute top-4 right-4 z-10 text-primary bg-surface-container-lowest/80 p-2 rounded-full backdrop-blur-sm shadow-sm cursor-pointer hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="h-[70%] w-full overflow-hidden bg-surface-container-high">
+<img alt="Classic Mille-feuille" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="classic french mille-feuille with vanilla cream crisp puff pastry elegant cafe setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzp_RHTas2bhRJFugfNzAkmVtorQmcrbBqRB1KA026eIWE7uyvqG6fOZ_oYwNbcl2rfrd8SAll8ytUivlpf1B5v77qaK3-oCCQ7lF-P5GEhXieJOnEvOii0JrMESdAHtVcwT_Ak3Kt1lrQs_ZgWD4GSoO0NHxEg-sP8qzIjSjTa6JLnAsu9j4fhykxhTiB8TwJFzR_HN-3KUkXXnb2r_W0mBwwDUmb5cZGLZjs2oYU_XguQe8Ab_LBA2PHYQEhmWOfiwFe0znlJqs"/>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between bg-surface-bright">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.2em] mb-2 block">法式经典</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background">大溪地香草拿破仑</h3>
+</div>
+<p class="font-body-lg text-body-lg text-on-background mt-4">¥ 380</p>
+</div>
+</div>
+<!-- Favorite Item 3 -->
+<div class="group relative bg-surface-container-lowest aspect-[3/4] overflow-hidden flex flex-col">
+<div class="absolute top-4 right-4 z-10 text-primary bg-surface-container-lowest/80 p-2 rounded-full backdrop-blur-sm shadow-sm cursor-pointer hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="h-[70%] w-full overflow-hidden bg-surface-container-high">
+<img alt="Lemon Tart" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="artisan lemon tart with torched meringue swirls modern bright food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5_yyaU9sNffMKQk2hUf--nXC5woSfR6OC0_hJ0ByCBzUKKFu4yfjHjyNryb7b_25soKv3_ZJAGaWw6XOC4eJi-dFugWYniT2-YVs1yHxGOn0qAE76zBiTdo78PDINaRFooNwPPnWefC-MS2AATJ-bHy_elkpIq5J_Sq6FUZXOhja2RIQJQ3mbqlJJtdBiNuDLkNHGbliUnUApXzvjZu7ZYzjB0eIYbI4zaF7xEhguE2poAenkC2w1jLvl-AlxeRHUZsRfN7M9Q-M"/>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between bg-surface-bright">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.2em] mb-2 block">招牌推荐</span>
+<h3 class="font-headline-sm text-headline-sm text-on-background">西西里柠檬蛋白霜塔</h3>
+</div>
+<p class="font-body-lg text-body-lg text-on-background mt-4">¥ 320</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Account Settings (账户设置) -->
+<section class="space-y-12">
+<div class="flex items-end justify-between border-b-[0.5px] border-surface-variant pb-4">
+<h2 class="font-headline-md text-headline-md text-on-background">账户设置</h2>
+</div>
+<div class="max-w-3xl space-y-8">
+<!-- Setting Item -->
+<div class="flex items-center justify-between py-6 border-b-[0.5px] border-surface-variant group cursor-pointer hover:bg-surface/50 transition-colors px-4 -mx-4">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl font-light">person</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-on-background">个人信息</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">管理您的姓名、生日及联系方式</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+<!-- Setting Item -->
+<div class="flex items-center justify-between py-6 border-b-[0.5px] border-surface-variant group cursor-pointer hover:bg-surface/50 transition-colors px-4 -mx-4">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl font-light">location_on</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-on-background">配送地址</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">管理您的收货地址</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+<!-- Setting Item -->
+<div class="flex items-center justify-between py-6 border-b-[0.5px] border-surface-variant group cursor-pointer hover:bg-surface/50 transition-colors px-4 -mx-4">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl font-light">credit_card</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-on-background">支付方式</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">管理绑定的银行卡及支付选项</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+</div>
+<div class="pt-8">
+<button class="px-8 py-4 bg-transparent border border-outline text-on-surface font-label-sm text-label-sm uppercase tracking-widest hover:bg-surface-variant transition-colors">
+                    退出登录
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-32 bg-[#F4F1EA] dark:bg-stone-900 border-t-[0.5px] border-stone-300 dark:border-stone-800">
+<div class="flex flex-col items-center gap-12 max-w-7xl mx-auto px-8 py-20">
+<div class="text-lg font-serif text-stone-800 dark:text-stone-200 font-headline-sm text-headline-sm">
+                L'Art de Gâteau
+            </div>
+<div class="flex flex-wrap justify-center gap-8 font-serif text-xs tracking-[0.2em] uppercase">
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#D4A373] underline-offset-4 hover:underline font-label-sm text-label-sm" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#D4A373] underline-offset-4 hover:underline font-label-sm text-label-sm" href="#">Shipping Info</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#D4A373] underline-offset-4 hover:underline font-label-sm text-label-sm" href="#">Store Locator</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#D4A373] underline-offset-4 hover:underline font-label-sm text-label-sm" href="#">Contact</a>
+</div>
+<div class="text-stone-500 dark:text-stone-500 font-body-md text-body-md text-center">
+                © 2024 L'Art de Gâteau. Crafted for the discerning palate.
+            </div>
+</div>
+</footer>
+</body></html>

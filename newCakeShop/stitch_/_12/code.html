@@ -1,0 +1,327 @@
+<!DOCTYPE html><html class="light" lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>我的订单 - 艺术足迹 | L'Art du Gâteau</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#82756a",
+                        "on-secondary-container": "#636360",
+                        "on-primary-fixed-variant": "#623f18",
+                        "primary": "#7d562d",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fcf9f2",
+                        "surface-container-high": "#ebe8e1",
+                        "surface-bright": "#fcf9f2",
+                        "primary-fixed": "#ffdcbd",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#f1eee7",
+                        "primary-container": "#d4a373",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "tertiary": "#5f5e5e",
+                        "surface-dim": "#dcdad3",
+                        "inverse-surface": "#31312c",
+                        "on-surface-variant": "#50453b",
+                        "surface-variant": "#e5e2db",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-error": "#ffffff",
+                        "background": "#fcf9f2",
+                        "outline-variant": "#d4c4b7",
+                        "on-secondary-fixed-variant": "#474744",
+                        "secondary-container": "#e1dfdc",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "secondary-fixed": "#e4e2de",
+                        "inverse-on-surface": "#f3f0e9",
+                        "surface-container-highest": "#e5e2db",
+                        "secondary-fixed-dim": "#c8c6c3",
+                        "on-primary-container": "#5b3912",
+                        "on-surface": "#1c1c18",
+                        "inverse-primary": "#f0bd8b",
+                        "on-primary-fixed": "#2c1600",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f6f3ec",
+                        "secondary": "#5e5e5c",
+                        "surface-tint": "#7d562d",
+                        "primary-fixed-dim": "#f0bd8b",
+                        "on-tertiary-container": "#414040",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#aeacac",
+                        "on-background": "#1c1c18"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-padding": "128px",
+                        "unit": "8px",
+                        "container-max": "1200px",
+                        "gutter": "32px",
+                        "margin-edge": "64px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Work Sans"],
+                        "display-lg": ["Noto Serif"],
+                        "body-lg": ["Work Sans"],
+                        "headline-md": ["Noto Serif"],
+                        "label-sm": ["Work Sans"],
+                        "headline-sm": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.8", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-[#F4F1EA] dark:bg-stone-900 border-b border-[#E5E2D9] dark:border-stone-800 w-full z-50">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-[1440px] mx-auto">
+<!-- Brand Logo -->
+<a class="text-2xl font-light italic text-stone-900 dark:text-stone-50 font-display-lg text-display-lg" href="#" style="font-size: 24px;">L'Art du Gâteau</a>
+<!-- Navigation Links -->
+<nav class="hidden md:flex items-center gap-8 font-noto-serif tracking-wide text-stone-800 dark:text-stone-100 font-body-md text-body-md">
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 transition-colors" href="#" style="">蛋糕精选</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 transition-colors" href="#" style="">季节限定</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 transition-colors" href="#" style=""><br></a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 transition-colors" href="#" style=""><br></a>
+</nav>
+<!-- Trailing Icons -->
+<div class="flex items-center gap-6 text-[#D4A373]">
+<button class="hover:opacity-70 transition-opacity duration-300" style="">
+<span class="material-symbols-outlined" data-icon="shopping_bag" style="">shopping_bag</span>
+</button>
+<button class="text-[#D4A373] border-b border-[#D4A373] pb-1 hover:opacity-70 transition-opacity duration-300 active:opacity-50 duration-200" style="">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: &quot;FILL&quot; 1;">person</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center w-full max-w-container-max mx-auto px-gutter pt-margin-edge pb-section-padding">
+<!-- Page Header -->
+<div class="w-full text-center mb-12">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-4" style="">我的订单</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic" style="">艺术足迹</p>
+<div class="w-12 h-px bg-outline-variant mx-auto mt-8"></div>
+</div>
+<!-- Tabs -->
+<div class="flex justify-center flex-wrap gap-8 mb-16 border-b border-surface-variant w-full max-w-3xl">
+<button class="pb-4 font-headline-sm text-[20px] text-primary border-b-[3px] border-primary -mb-[2px] transition-colors" style="">全部</button>
+<button class="pb-4 font-headline-sm text-[20px] text-on-surface-variant hover:text-on-surface transition-colors" style="">待付款</button>
+<button class="pb-4 font-headline-sm text-[20px] text-on-surface-variant hover:text-on-surface transition-colors" style="">进行中</button>
+<button class="pb-4 font-headline-sm text-[20px] text-on-surface-variant hover:text-on-surface transition-colors" style="">已完成</button>
+<button class="pb-4 font-headline-sm text-[20px] text-on-surface-variant hover:text-on-surface transition-colors" style="">待评价</button>
+</div>
+<!-- Orders List -->
+<div class="w-full max-w-3xl flex flex-col gap-16">
+<!-- Order Item 1 -->
+<div class="flex flex-col md:flex-row items-start gap-8 group">
+<!-- Image Gallery Style -->
+<div class="w-full md:w-1/3 aspect-[4/5] bg-surface-container overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(49,49,44,0.05)]">
+<img alt="Order thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A delicate multi-layered strawberry vanilla cake with minimalist white frosting and fresh berries on top, set on a dark textured background with soft, dramatic side lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl3VfKq6DuguUea5Kei-MBqd9KAGVWNJD1-e0eCQzwVPaXCAlyu2mbOyZ9jgHCdbwWc6njJWRV_vY__DgitElpMcjLrU_13J9y6rD23dM7dzLZ5LRFnsMn6WVEvW1-4qQwkEmLe8mHAaf1tRAELboAZJYP00TrUrNeti7lChnSBS3T9nBlMdXJpLCsC_hj2LuUO7A018JiZBssJVpuX-ud_lLN5Klcq1Y0irydJa272LiREoWV86BG71wZr-gGe8UL36orekOiWRo" style="">
+</div>
+<!-- Order Details -->
+<div class="w-full md:w-2/3 flex flex-col pt-4 h-full min-h-[calc(100%-2rem)]">
+<div class="flex justify-between items-baseline mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest" style="">ORD-2023-089</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest" style="">Completed</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2" style="">黑森林夜曲 / Forêt Noire</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">2023年10月12日</p>
+<div class="flex items-center gap-4 mb-8">
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">经典</span>
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">含酒精</span>
+</div>
+<div class="mt-auto pt-6 border-t border-surface-variant flex justify-between items-center w-full">
+<span class="font-body-lg text-body-lg text-on-surface" style="">总计</span>
+<span class="font-headline-sm text-headline-sm text-on-surface" style="">¥ 480</span>
+</div>
+</div>
+</div>
+<div class="w-full h-px bg-surface-container-highest"></div>
+<!-- Order Item 2 -->
+<div class="flex flex-col md:flex-row items-start gap-8 group">
+<!-- Image Gallery Style -->
+<div class="w-full md:w-1/3 aspect-[4/5] bg-surface-container overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(49,49,44,0.05)]">
+<img alt="Order thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An artisanal lemon tart with perfectly torched meringue peaks, placed on a matte black ceramic plate, minimal styling, overhead soft natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7ZwoXZzhWrQKqZjmwbbPrs6f8nObW7-x3Q8JSHtoKtXfQuB_-xvezIO_NCxvFlR3E4r4c43evM3kilrIE3gBAWFMmjMt-7OGMEdp6R5xPUq_rRlcgK56QMVlsMuMpGiHdXmHenF8iZnhRuBmZN7UzE8bglnanRSlTf04JM_igZw_1eDRLK5qp4dLUlmeFh9WyS4htNMC4Mowqcq38EHUbBoUmg3bLULvYLNMqygwrH6syZQuiETnRSK38p_Wkho4FEIhwcKo1mTA" style="">
+</div>
+<!-- Order Details -->
+<div class="w-full md:w-2/3 flex flex-col pt-4 h-full min-h-[calc(100%-2rem)]">
+<div class="flex justify-between items-baseline mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest" style="">ORD-2023-112</span>
+<span class="font-label-sm text-label-sm text-[#7d562d] uppercase tracking-widest" style="">Processing</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2" style="">普罗旺斯之夏 / Tarte au Citron</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">2023年11月05日</p>
+<div class="flex items-center gap-4 mb-8">
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">季节限定</span>
+</div>
+<div class="mt-auto pt-6 border-t border-surface-variant flex justify-between items-center w-full">
+<span class="font-body-lg text-body-lg text-on-surface" style="">总计</span>
+<span class="font-headline-sm text-headline-sm text-on-surface" style="">¥ 320</span>
+</div>
+</div>
+</div>
+<div class="w-full h-px bg-surface-container-highest"></div>
+<!-- Order Item 3 -->
+<div class="flex flex-col md:flex-row items-start gap-8 group">
+<!-- Image Gallery Style -->
+<div class="w-full md:w-1/3 aspect-[4/5] bg-surface-container overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(49,49,44,0.05)]">
+<img alt="Order thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A delicate multi-layered strawberry vanilla cake with minimalist white frosting and fresh berries on top, set on a dark textured background with soft, dramatic side lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCese0Cexmzvm93PsW_SysYxgu7EGKyqQs2XmsvPoo0HWp2GEPMIUNM9VnlbQb-I1gNCAARR4KQaPhFyCjPyoOl61gl5SpxaSHqGAzpRQqfJYLilzgrgfzCQpCS3EBloKDgByq8_DVh0ff3xzem2sFbzt_4-he9anJVOfw8yPqO9E7NJea15Rl8OnKu46cLgqpWZdl4vFL4br78XfZVMDR5L6cZYLAGXBGBiNQcuWrIUzOGhuodc7JfeESIVnprKsdRVbEP5QhUOGM" style="">
+</div>
+<!-- Order Details -->
+<div class="w-full md:w-2/3 flex flex-col pt-4 h-full min-h-[calc(100%-2rem)]">
+<div class="flex justify-between items-baseline mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest" style="">ORD-2023-115</span>
+<span class="font-label-sm text-label-sm text-error uppercase tracking-widest" style="">Pending Payment</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2" style="">皇家玛德琳 / Madeleines Royales</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">2023年11月10日</p>
+<div class="flex items-center gap-4 mb-8">
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">常温点心</span>
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">下午茶</span>
+</div>
+<div class="mt-auto pt-6 border-t border-surface-variant flex justify-between items-center w-full">
+<span class="font-body-lg text-body-lg text-on-surface" style="">总计</span>
+<span class="font-headline-sm text-headline-sm text-on-surface" style="">¥ 180</span>
+</div>
+</div>
+</div>
+<div class="w-full h-px bg-surface-container-highest"></div>
+<!-- Order Item 4 -->
+<div class="flex flex-col md:flex-row items-start gap-8 group">
+<!-- Image Gallery Style -->
+<div class="w-full md:w-1/3 aspect-[4/5] bg-surface-container overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(49,49,44,0.05)]">
+<img alt="Order thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An artisanal lemon tart with perfectly torched meringue peaks, placed on a matte black ceramic plate, minimal styling, overhead soft natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs6pAOb7aU_r-FdAo2YTYNE7NfZhKIVTmFq8DcDsOFtNpap8oOLLjTGLsX36kbhojUdH3UFGcsLDKKacwjSf-0-59de2Pl0Yzt0G59JbUfn2Ha1Nz8qowv5LY8U9TrwZlMc_pVFRalXXjy_Qzt7FkxUenYO2qWW9QnDw0jc37H4IekrLMTn7n0plyuNahBysm4REE5fI9rSX6tKYyak7LJEda1JniTAK2ig-box6X5OAHRk7G2NyrUsLjwcQzVZxIZzjkrV8mabjw" style="">
+</div>
+<!-- Order Details -->
+<div class="w-full md:w-2/3 flex flex-col pt-4 h-full min-h-[calc(100%-2rem)]">
+<div class="flex justify-between items-baseline mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest" style="">ORD-2023-118</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest" style="">Completed</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2" style="">歌剧院魅影 / L'Opéra</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">2023年11月15日</p>
+<div class="flex items-center gap-4 mb-8">
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">经典</span>
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">浓郁</span>
+</div>
+<div class="mt-auto pt-6 border-t border-surface-variant flex justify-between items-center w-full">
+<span class="font-body-lg text-body-lg text-on-surface" style="">总计</span>
+<span class="font-headline-sm text-headline-sm text-on-surface" style="">¥ 520</span>
+</div>
+</div>
+</div>
+<div class="w-full h-px bg-surface-container-highest"></div>
+<!-- Order Item 5 -->
+<div class="flex flex-col md:flex-row items-start gap-8 group">
+<!-- Image Gallery Style -->
+<div class="w-full md:w-1/3 aspect-[4/5] bg-surface-container overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(49,49,44,0.05)]">
+<img alt="Order thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A delicate multi-layered strawberry vanilla cake with minimalist white frosting and fresh berries on top, set on a dark textured background with soft, dramatic side lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeAMkVjHEuWToBBuZR6wa2Aw-LN0xs22HCl2OIXFSQ_qJ-0rXIHGirV_Irf_VYxxoHTmfhBIDGHs8CitILhQ6jWo4p_1FkQXfWWG1yhYzW-D5kW5O_E_s9Mu5R5nxQqkNEgEfwu0ODQTYLZMyYB1oFIKZB9ie7GkHDak0hpVH7G4Ns0JDTZc_CUUmisoZNrnQmUhzfe830R11y3_NE-AAtKPAM4oOAMKpLb9ii4KHJw2yZwCJewP_RLGk7SwPqUWGPCuksmKu4Owc" style="">
+</div>
+<!-- Order Details -->
+<div class="w-full md:w-2/3 flex flex-col pt-4 h-full min-h-[calc(100%-2rem)]">
+<div class="flex justify-between items-baseline mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest" style="">ORD-2023-120</span>
+<span class="font-label-sm text-label-sm text-[#7d562d] uppercase tracking-widest" style="">To Review</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2" style="">凡尔赛玫瑰 / Rose de Versailles</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">2023年11月22日</p>
+<div class="flex items-center gap-4 mb-8">
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">花香</span>
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">轻盈</span>
+</div>
+<div class="mt-auto pt-6 border-t border-surface-variant flex justify-between items-center w-full">
+<span class="font-body-lg text-body-lg text-on-surface" style="">总计</span>
+<span class="font-headline-sm text-headline-sm text-on-surface" style="">¥ 460</span>
+</div>
+</div>
+</div>
+<div class="w-full h-px bg-surface-container-highest"></div>
+<!-- Order Item 6 -->
+<div class="flex flex-col md:flex-row items-start gap-8 group">
+<!-- Image Gallery Style -->
+<div class="w-full md:w-1/3 aspect-[4/5] bg-surface-container overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(49,49,44,0.05)]">
+<img alt="Order thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An artisanal lemon tart with perfectly torched meringue peaks, placed on a matte black ceramic plate, minimal styling, overhead soft natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEHKuWeqsc06VH1jdnMVgwvUs97s0kWRgNNyjdGygMY5xTuctZadqsC5o6gwWrkaCRgNjyg-gc5USoNntg94ZrApJpxZCObjdENgtly5fEEnUQWLmvGSgzhu6bnHs77lweuEYoYGpjX3x7-dX6oiyWsN6eyPO5XUFRsUpWgFm74YG7vE3c61jYOk6D8XuNaw77zKel5KI2WHUnYmK_FbK-61bNv0mQ-uZ8DhMFMyVtMaNFez2GLjbwRKW8uied9VhQvo3lEb5RRrY" style="">
+</div>
+<!-- Order Details -->
+<div class="w-full md:w-2/3 flex flex-col pt-4 h-full min-h-[calc(100%-2rem)]">
+<div class="flex justify-between items-baseline mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest" style="">ORD-2023-125</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest" style="">Completed</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2" style="">巴黎布雷斯特 / Paris-Brest</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">2023年11月28日</p>
+<div class="flex items-center gap-4 mb-8">
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">坚果</span>
+<span class="inline-flex items-center justify-center px-3 py-1 bg-surface-container rounded-sm font-label-sm text-label-sm text-on-surface-variant" style="">经典</span>
+</div>
+<div class="mt-auto pt-6 border-t border-surface-variant flex justify-between items-center w-full">
+<span class="font-body-lg text-body-lg text-on-surface" style="">总计</span>
+<span class="font-headline-sm text-headline-sm text-on-surface" style="">¥ 380</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex items-center justify-center gap-4 mt-24 w-full max-w-3xl pt-8">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors disabled:opacity-30" disabled="" style="">
+<span class="material-symbols-outlined" style="">chevron_left</span>
+</button>
+<div class="flex items-center gap-2 font-headline-sm text-[16px]">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-on-primary" style="">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" style="">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" style="">3</button>
+<span class="text-on-surface-variant px-2 tracking-widest" style="">...</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" style="">8</button>
+</div>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" style="">
+<span class="material-symbols-outlined" style="">chevron_right</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#F4F1EA] dark:bg-stone-950 border-t border-[#E5E2D9] dark:border-stone-800 w-full mt-32">
+<div class="flex flex-col items-center justify-center w-full px-8 py-20 gap-8 max-w-[1440px] mx-auto">
+<!-- Brand -->
+<div class="text-lg font-medium text-stone-800 dark:text-stone-200 font-headline-sm text-headline-sm text-center" style="">
+                L'Art du Gâteau
+            </div>
+<!-- Links -->
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-noto-serif text-sm tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 focus:underline focus:underline-offset-4 font-label-sm text-label-sm" href="#" style="">法律条款</a>
+<a class="font-noto-serif text-sm tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 focus:underline focus:underline-offset-4 font-label-sm text-label-sm" href="#" style="">配送说明</a>
+<a class="font-noto-serif text-sm tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 focus:underline focus:underline-offset-4 font-label-sm text-label-sm" href="#" style="">联系我们</a>
+<a class="font-noto-serif text-sm tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 focus:underline focus:underline-offset-4 font-label-sm text-label-sm" href="#" style="">加入我们</a>
+</nav>
+<!-- Copyright -->
+<div class="font-noto-serif text-sm tracking-wider text-stone-500 dark:text-stone-400 font-label-sm text-label-sm mt-4 text-center" style="">
+                © 2024 L'Art du Gâteau 匠心法式甜点 版权所有
+            </div>
+</div>
+</footer>
+</body></html>

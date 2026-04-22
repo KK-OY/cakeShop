@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>修改个人信息 - LUMière Patisserie</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#7d562d",
+                        "primary-fixed": "#ffdcbd",
+                        "surface-container-high": "#ebe8e1",
+                        "primary-container": "#d4a373",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#d4c4b7",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#31312c",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#636360",
+                        "inverse-primary": "#f0bd8b",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "secondary-fixed-dim": "#c8c6c3",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "primary-fixed-dim": "#f0bd8b",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e5e2db",
+                        "surface-bright": "#fcf9f2",
+                        "on-background": "#1c1c18",
+                        "tertiary": "#5f5e5e",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "on-primary-fixed": "#2c1600",
+                        "surface-container-low": "#f6f3ec",
+                        "background": "#fcf9f2",
+                        "on-secondary-fixed-variant": "#474744",
+                        "surface": "#fcf9f2",
+                        "secondary": "#5e5e5c",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#f1eee7",
+                        "surface-tint": "#7d562d",
+                        "outline": "#82756a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-dim": "#dcdad3",
+                        "on-tertiary-container": "#414040",
+                        "secondary-fixed": "#e4e2de",
+                        "on-primary-container": "#5b3912",
+                        "tertiary-fixed": "#e4e2e1",
+                        "surface-variant": "#e5e2db",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#50453b",
+                        "on-primary-fixed-variant": "#623f18",
+                        "tertiary-container": "#aeacac",
+                        "secondary-container": "#e1dfdc",
+                        "on-surface": "#1c1c18",
+                        "inverse-on-surface": "#f3f0e9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-padding": "128px",
+                        "margin-edge": "64px",
+                        "gutter": "32px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Work Sans"],
+                        "body-lg": ["Work Sans"],
+                        "headline-sm": ["Noto Serif"],
+                        "display-lg": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "body-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.8", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Removing default input styles for the minimalist line look */
+        input[type="text"], input[type="tel"], input[type="email"], input[type="date"] {
+            box-shadow: none !important;
+        }
+        /* Custom date picker icon color */
+        ::-webkit-calendar-picker-indicator {
+            filter: invert(0.4) sepia(0.1) saturate(0.5) hue-rotate(340deg) brightness(0.9) contrast(0.9);
+            opacity: 0.5;
+            cursor: pointer;
+        }
+        ::-webkit-calendar-picker-indicator:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body class="bg-[#FCF9F2] text-on-surface antialiased font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800 transition-colors duration-300">
+<div class="flex justify-between items-center h-20 px-8 md:px-16 w-full max-w-[1440px] mx-auto">
+<div class="flex-1 flex justify-start hidden md:flex space-x-8">
+<a class="font-serif tracking-widest text-sm text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors hover:opacity-70 duration-300" href="#">精品蛋糕</a>
+<a class="font-serif tracking-widest text-sm text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors hover:opacity-70 duration-300" href="#">关于我们</a>
+<a class="font-serif tracking-widest text-sm text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors hover:opacity-70 duration-300" href="#">联系我们</a>
+</div>
+<a class="font-serif text-2xl tracking-tighter text-stone-800 dark:text-stone-100 flex-shrink-0 mx-auto hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150" href="#">
+                LUMière Patisserie
+            </a>
+<div class="flex-1 flex justify-end items-center space-x-6 text-[#D4A373]">
+<button class="hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<button class="text-stone-900 dark:text-white pb-1 hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-section-padding min-h-screen flex justify-center">
+<div class="w-full max-w-2xl px-8 md:px-0">
+<!-- Page Header -->
+<div class="mb-24 text-center">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-4">修改个人信息</h1>
+<div class="w-12 h-[1px] bg-outline-variant mx-auto"></div>
+</div>
+<!-- Avatar Section -->
+<div class="flex flex-col items-center mb-24">
+<div class="relative w-32 h-32 rounded-full overflow-hidden mb-6 group cursor-pointer shadow-[0_20px_40px_-15px_rgba(49,49,44,0.08)]">
+<img alt="Current Avatar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist portrait of a person in warm muted tones, soft gallery lighting, high end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq2yoKrlB7M4tjJWQkpTKwX6kSViaLKCGlTjQgdQpyLho7bz1eqBGI47gwD1zDlf5uXSYCc1VZjZ7r41_ssECSENk3pyOuKzAjSbG64AFJcw4GeNn-B9uzlfEXpU7DRo3FMJp-JHP-2P5uePQ6Cj_7gOUEG1fSfS1laafCzaVwUVluAAMTl7YOQr5I1kaLjHxKY7KJSJvfxSR3N2zAIJYZiFvR6cF6R0bdvDJviKrQQ-6b0MirK_VSCvaKCJlMTe0jrJW-WB8cdzI"/>
+<div class="absolute inset-0 bg-inverse-surface/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 0;">photo_camera</span>
+</div>
+</div>
+<button class="font-label-sm text-label-sm text-primary-container tracking-widest hover:text-primary transition-colors duration-300 uppercase">
+                    更换头像
+                </button>
+</div>
+<!-- Edit Form -->
+<form class="space-y-2">
+<!-- Nickname -->
+<div class="group border-b-[0.5px] border-surface-variant py-6 flex flex-col md:flex-row md:items-center justify-between transition-colors focus-within:border-primary-container">
+<label class="font-headline-sm text-headline-sm text-on-surface-variant w-32 mb-2 md:mb-0 shrink-0">昵称</label>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-lg text-body-lg text-on-surface placeholder:text-on-surface-variant/30 md:text-right p-0 outline-none" placeholder="请输入昵称" type="text" value="Lumière_Guest"/>
+</div>
+<!-- Phone -->
+<div class="group border-b-[0.5px] border-surface-variant py-6 flex flex-col md:flex-row md:items-center justify-between transition-colors focus-within:border-primary-container">
+<label class="font-headline-sm text-headline-sm text-on-surface-variant w-32 mb-2 md:mb-0 shrink-0">手机号</label>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-lg text-body-lg text-on-surface placeholder:text-on-surface-variant/30 md:text-right p-0 outline-none" placeholder="请输入手机号" type="tel" value="+86 138 0000 0000"/>
+</div>
+<!-- Email -->
+<div class="group border-b-[0.5px] border-surface-variant py-6 flex flex-col md:flex-row md:items-center justify-between transition-colors focus-within:border-primary-container">
+<label class="font-headline-sm text-headline-sm text-on-surface-variant w-32 mb-2 md:mb-0 shrink-0">邮箱</label>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-lg text-body-lg text-on-surface placeholder:text-on-surface-variant/30 md:text-right p-0 outline-none" placeholder="请输入邮箱" type="email" value="guest@lumiere.com"/>
+</div>
+<!-- Gender -->
+<div class="group border-b-[0.5px] border-surface-variant py-6 flex flex-col md:flex-row md:items-center justify-between transition-colors">
+<label class="font-headline-sm text-headline-sm text-on-surface-variant w-32 mb-4 md:mb-0 shrink-0">性别</label>
+<div class="w-full flex md:justify-end gap-12">
+<label class="flex items-center gap-3 cursor-pointer group/radio">
+<input checked="" class="text-primary-container focus:ring-primary-container focus:ring-offset-surface border-outline-variant bg-transparent w-4 h-4" name="gender" type="radio"/>
+<span class="font-body-md text-body-md text-on-surface group-hover/radio:text-primary transition-colors">女士</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group/radio">
+<input class="text-primary-container focus:ring-primary-container focus:ring-offset-surface border-outline-variant bg-transparent w-4 h-4" name="gender" type="radio"/>
+<span class="font-body-md text-body-md text-on-surface group-hover/radio:text-primary transition-colors">先生</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group/radio">
+<input class="text-primary-container focus:ring-primary-container focus:ring-offset-surface border-outline-variant bg-transparent w-4 h-4" name="gender" type="radio"/>
+<span class="font-body-md text-body-md text-on-surface group-hover/radio:text-primary transition-colors">保密</span>
+</label>
+</div>
+</div>
+<!-- Birthday -->
+<div class="group border-b-[0.5px] border-surface-variant py-6 flex flex-col md:flex-row md:items-center justify-between transition-colors focus-within:border-primary-container">
+<label class="font-headline-sm text-headline-sm text-on-surface-variant w-32 mb-2 md:mb-0 shrink-0">生日</label>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-lg text-body-lg text-on-surface placeholder:text-on-surface-variant/30 md:text-right p-0 outline-none appearance-none" style="color-scheme: light;" type="date" value="1995-08-15"/>
+</div>
+<!-- Action Area -->
+<div class="pt-24 flex justify-center">
+<button class="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-16 py-5 tracking-widest hover:bg-primary hover:text-on-primary transition-colors duration-500 shadow-[0_10px_30px_-10px_rgba(212,163,115,0.3)]" type="button">
+                        保存修改
+                    </button>
+</div>
+</form>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-32 bg-[#F4F1EA] dark:bg-stone-900 border-t-[0.5px] border-[#E5E2D9] dark:border-stone-800">
+<div class="flex flex-col md:flex-row justify-between items-center py-16 px-8 md:px-16 w-full gap-8 max-w-[1440px] mx-auto">
+<span class="font-serif italic text-lg text-stone-700 dark:text-stone-300 opacity-80 hover:opacity-100 transition-opacity">
+                LUMière Patisserie
+            </span>
+<div class="flex space-x-6">
+<a class="font-serif text-xs leading-loose tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">隐私政策</a>
+<a class="font-serif text-xs leading-loose tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">服务条款</a>
+<a class="font-serif text-xs leading-loose tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">配送说明</a>
+</div>
+<p class="font-serif text-xs leading-loose tracking-wider text-[#D4A373]">
+                © 2024 LUMière Patisserie. 艺境甜点 版权所有
+            </p>
+</div>
+</footer>
+</body></html>

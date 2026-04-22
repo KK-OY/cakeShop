@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>艺术蛋糕坊 | Artistic Cake Shop</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#7d562d",
+                        "on-background": "#1c1c18",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "surface-variant": "#e5e2db",
+                        "primary-fixed-dim": "#f0bd8b",
+                        "on-primary-fixed-variant": "#623f18",
+                        "surface-container-high": "#ebe8e1",
+                        "on-secondary-fixed-variant": "#474744",
+                        "tertiary-container": "#aeacac",
+                        "surface-bright": "#fcf9f2",
+                        "outline": "#82756a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "tertiary": "#5f5e5e",
+                        "background": "#fcf9f2",
+                        "secondary": "#5e5e5c",
+                        "surface-container": "#f1eee7",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#f0bd8b",
+                        "surface-container-low": "#f6f3ec",
+                        "on-secondary-container": "#636360",
+                        "secondary-fixed-dim": "#c8c6c3",
+                        "primary-fixed": "#ffdcbd",
+                        "tertiary-fixed": "#e4e2e1",
+                        "surface-container-highest": "#e5e2db",
+                        "inverse-surface": "#31312c",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "outline-variant": "#d4c4b7",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f3f0e9",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1c1c18",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#414040",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#e1dfdc",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#50453b",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#2c1600",
+                        "on-primary-container": "#5b3912",
+                        "primary-container": "#d4a373",
+                        "surface-tint": "#7d562d",
+                        "surface-dim": "#dcdad3",
+                        "surface": "#fcf9f2",
+                        "secondary-fixed": "#e4e2de"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-padding": "128px",
+                        "unit": "8px",
+                        "margin-edge": "64px",
+                        "container-max": "1200px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Work Sans"],
+                        "body-md": ["Work Sans"],
+                        "headline-sm": ["Noto Serif"],
+                        "display-lg": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "label-sm": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.8", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar JSON Component -->
+<header class="bg-[#F4F1EA] dark:bg-stone-900 docked full-width top-0 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800 shadow-none sticky z-50">
+<div class="flex justify-between items-center px-12 h-20 w-full max-w-[1440px] mx-auto">
+<!-- Navigation Links -->
+<nav class="hidden md:flex items-center gap-8 font-serif tracking-widest text-sm uppercase">
+<a class="text-[#D4A373] border-b border-[#D4A373] pb-1 cursor-pointer active:opacity-70" href="#">品牌故事</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70" href="#">蛋糕商城</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70" href="#">关于我们</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70" href="#">联系我们</a>
+</nav>
+<!-- Brand Logo -->
+<div class="text-2xl font-serif font-light text-stone-800 dark:text-stone-100 tracking-[0.2em] flex-shrink-0 text-[#D4A373]">
+                艺术蛋糕坊
+            </div>
+<!-- Trailing Icons -->
+<div class="flex items-center gap-6">
+<button class="text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+<button class="text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-500 ease-in-out cursor-pointer active:opacity-70 relative">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Banner -->
+<section class="relative w-full min-h-[870px] flex items-center justify-center overflow-hidden bg-surface-variant">
+<div class="absolute inset-0 z-0">
+<img alt="Minimalist sculptural white mousse cake on a pedestal" class="w-full h-full object-cover object-center opacity-80" data-alt="A high-end, minimalist artistic cake on a simple pedestal. The cake is a pure white, sculptural mousse cake with elegant, smooth geometric curves, resembling a piece of modern art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO3sYGHTrUtTaz3iygUJLp8N3jtlzcBGlxa4Di-nAmr5CM4_ZVv1ve3H6dHTPmMpt9PlmyuO3ZiG39jiY2UNwWTXpwojPH3LYTbXfN6JKwHOvHm6m9uHbWPbsg30nhqX8yMZzBZJpAj5lge7vEpcKkoWJd15396IWbrJgv0FlZHYi0Tr6kw9opzU1VtMLBXVAYNeuJfbgq0ZppEwW9eO79pQGsPpRWGMuUGD15mJ8Z6vNPIpa11V3dRhkCwitetFgNrjjgEzQ5Rsk"/>
+<div class="absolute inset-0 bg-white/40 mix-blend-overlay"></div>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center px-4 max-w-3xl bg-white/70 backdrop-blur-sm p-12 rounded-sm shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-[0.2em] mb-6">纯粹之艺 / 匠心之选</span>
+<h1 class="font-display-lg text-display-lg text-on-background mb-8 drop-shadow-sm">将味觉化为视觉艺术</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-lg">
+                    每一款蛋糕，都是时间的沉淀与灵感的结晶。我们致力于用极简的表达，还原食材最本真的惊艳。
+                </p>
+<button class="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-10 py-4 uppercase tracking-widest hover:bg-primary-container hover:text-primary-container transition-colors duration-500 border border-primary-container">
+                    探索全系作品
+                </button>
+</div>
+</section>
+<!-- The Art of Pâtisserie (Brand Story) -->
+<section class="py-section-padding px-margin-edge bg-surface">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1 relative">
+<div class="aspect-[3/4] overflow-hidden rounded-sm bg-surface-variant shadow-[0_40px_60px_-15px_rgba(28,28,24,0.05)]">
+<img alt="Sculptural White Cream Cake" class="w-full h-full object-cover grayscale-[30%]" data-alt="Minimalist white cream cake, delicate and sculptural, elegant pastry design, neutral tones, soft diffused side lighting highlighting texture, editorial feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsKLyNg4aBy_SyXTBEmAnJ_YAkyfSPqeTof-lOdinDBWS_axYV0zAp_DnJk9SdowpoUCiXTOjYtzrrHOtLmY_IkR136nn4S9M6T0YuEgZIQb_1YrNDlvd5e7qwrbwddIhvczGy2uPiwUPg_9N2j-6mUouG2CtTOAwOcT_umDRtzJbYXb9SMTq7XU2KaUnfc89iF9NofBL-e8SE_EicSq_ReVfEoXKjUSBo-RlvyT_xvxjlmiS8XLU7FF_uBQHeHg-WAXzVJrqsxm4"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-12 -right-12 w-48 h-48 bg-surface-container-high rounded-full -z-10 blur-3xl opacity-50"></div>
+</div>
+<div class="order-1 md:order-2 flex flex-col justify-center px-4 md:px-12">
+<h2 class="font-headline-md text-headline-md text-on-background mb-8">糕点之术<br/><span class="text-outline">The Art of Pâtisserie</span></h2>
+<div class="w-12 h-[1px] bg-outline mb-8"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        在艺术蛋糕坊，我们坚信“少即是多”。剔除繁复的装饰，将全部的精力投入到风味的平衡与层次的构建之中。
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-10">
+                        从甄选法国特定产区的黄油，到运用日本宇治的珍稀抹茶，每一口不仅是味蕾的享受，更是与自然风土的一次宁静对话。
+                    </p>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary uppercase tracking-widest hover:text-on-background transition-colors duration-300" href="#">
+                        阅读品牌故事 <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Featured Masterpieces (Bento Grid) -->
+<section class="py-section-padding px-margin-edge bg-background border-t-[0.5px] border-surface-variant">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-background mb-4">典藏杰作</h2>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-widest">Featured Masterpieces</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[400px]">
+<!-- Item 1: Large Featured -->
+<div class="md:col-span-8 relative group overflow-hidden bg-surface-container-low shadow-[0_20px_40px_-10px_rgba(28,28,24,0.03)] rounded-sm">
+<img alt="Delicate Fruit Tart" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-90" data-alt="Overhead shot of an elegant fruit tart with fresh berries and delicate glaze" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHWzHzyMQUurGt0vlEbphBUQ6OaxaDkzMv_LVLXM6SJ3qmfBpWTkoe3888MbfWSBumDhuqeMgMdgn-ideX4pw8nMpiTJRnYu3taUvI4z73m_HUBTt3kQKLvz0PrFWEqleDGPlGbSQ5kbQxyEC3xeJcN7eyE-ZXS3aU3QAalUpQO3yohgTGT-GfNzdDEmauZ3CILp2VhnfN5bcRmkmjLpdjQ-BJibtvL5Ifh721hLlerT0yNAA1LRYOcKfqrmpi4jxk4sCyg-vTPPc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent flex flex-col justify-end p-10">
+<span class="inline-block bg-background/90 text-on-background font-label-sm text-label-sm px-3 py-1 mb-4 backdrop-blur-sm self-start">法式鲜果塔</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-2">缤纷鲜果 | Symphonie de Fruits</h3>
+<p class="font-body-md text-body-md text-surface-container mb-6 opacity-80 max-w-md">精选时令鲜果，搭配香草卡仕达酱与酥脆塔皮，清新怡人。</p>
+<!-- Custom Flavor Profile Scale -->
+<div class="flex items-center gap-6 mt-4 border-t border-surface-variant/30 pt-4 w-64">
+<div class="flex flex-col gap-1 w-full">
+<div class="flex justify-between font-label-sm text-[10px] text-surface"><span>甜度</span><span class="font-mono">05</span></div>
+<div class="h-[1px] w-full bg-surface-variant/30 relative"><div class="absolute left-0 top-0 h-full w-[50%] bg-surface"></div></div>
+</div>
+<div class="flex flex-col gap-1 w-full">
+<div class="flex justify-between font-label-sm text-[10px] text-surface"><span>清新度</span><span class="font-mono">08</span></div>
+<div class="h-[1px] w-full bg-surface-variant/30 relative"><div class="absolute left-0 top-0 h-full w-[80%] bg-surface"></div></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2: Square Small -->
+<div class="md:col-span-4 relative group overflow-hidden bg-surface-container-low shadow-[0_20px_40px_-10px_rgba(28,28,24,0.03)] rounded-sm">
+<img alt="Matcha Yuzu" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-90" data-alt="Minimalist slice of vibrant green matcha and yellow yuzu layered cake on a plain white porcelain dessert plate, bright clean lighting, stark shadows, modern minimalist food styling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU_2tk3CRPdS0M1NFoY82NANYAbGW7qSJmVWNeqUUf-DkOJeYdLwfcqI6JZz5eNglRP2H7mAagECIfXNhWvCDRcDqOEH69mpdV0OpX1zjFWDwf4Dz5pfq3b4_2Aes19wUEb3GPhM1g46QtoBHwbarw9are9vAMcnki2RLiWQ1PxtGrXkzRqdPsSiQUrrijwWXhi_ZE1uwTYNt2G8DrfYgm_f3Xn4QOalrn5ZHwhouMb_D1qGYeIEfoKnXkbxHVddU_zVMUtXMVG1s"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent flex flex-col justify-end p-8">
+<span class="inline-block bg-background/90 text-on-background font-label-sm text-label-sm px-3 py-1 mb-3 backdrop-blur-sm self-start">清新茶韵</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-1">初春苔庭</h3>
+<p class="font-body-md text-body-md text-surface-container opacity-80">宇治抹茶与高知柚子的清冷碰撞。</p>
+</div>
+</div>
+<!-- Item 3: Wide Bottom -->
+<div class="md:col-span-12 relative group overflow-hidden bg-surface-container-low shadow-[0_20px_40px_-10px_rgba(28,28,24,0.03)] rounded-sm h-[300px]">
+<img alt="Vanilla Bean" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-90 object-center" data-alt="Long rectangular minimalist vanilla bean tart decorated with perfectly uniform white cream dollops, sitting on a textured beige linen cloth, soft muted natural light, elegant bakery aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKNfZC9ka1C0NLqUnUUAjQ3eFhjx_pY8lbs2ues8zb1Bggh96l9fCM4GiuemMulTxtUo1Xmx6Wz0cKGyTZqntsQ6dk_rroHkxqz2YPELRA5JNih5TF8QZayrhYKuz7d8vbc1OCz2wfSL3SrpBUyH6ahy-Awbghoe_cBfg84cofD28MRxvGOKXqC95Kanx-x96-Luj4KZ93tWfrD6IqRe9U3oIoplSInKM6gbG12RSR0KCWIIi5ijBijWQOKJ8PESkeqAf3JNjkw_4"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/60 to-transparent flex flex-col justify-center p-12">
+<div class="max-w-md">
+<span class="inline-block bg-surface-variant text-on-surface-variant font-label-sm text-label-sm px-3 py-1 mb-4 self-start">优雅原味</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">极简香草</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">马达加斯加香草荚的纯粹吟唱，质地如云朵般轻盈。</p>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary uppercase tracking-widest hover:text-on-background transition-colors duration-300" href="#">
+                                    查看详情 <span class="material-symbols-outlined text-sm">east</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center">
+<button class="bg-transparent border border-outline text-on-background font-label-sm text-label-sm px-8 py-3 uppercase tracking-widest hover:bg-outline hover:text-on-primary transition-colors duration-500">
+                        浏览完整菜单
+                    </button>
+</div>
+</div>
+</section>
+<!-- Seasonal Collection Teaser -->
+<section class="py-section-padding bg-surface-container-high relative overflow-hidden">
+<!-- Asymmetric decorative shapes -->
+<div class="absolute top-0 right-0 w-[40%] h-full bg-surface opacity-50 transform skew-x-12 translate-x-32"></div>
+<div class="max-w-container-max mx-auto px-margin-edge relative z-10">
+<div class="flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 flex flex-col items-start">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-[0.2em] mb-4">Limited Edition</span>
+<h2 class="font-headline-md text-headline-md text-on-background mb-6">秋之意象<br/>季节限定系列</h2>
+<div class="w-8 h-[1px] bg-primary mb-6"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">
+                            捕捉秋日落叶的颜色与空气中微凉的温度。以栗子、无花果与红茶为核心，打造属于这个季节的温暖记忆。限量发售，仅提供至十一月末。
+                        </p>
+<button class="bg-on-background text-on-primary font-label-sm text-label-sm px-10 py-4 uppercase tracking-widest hover:bg-primary-container hover:text-on-primary-container transition-colors duration-500">
+                            预定秋季限定
+                        </button>
+</div>
+<div class="w-full md:w-1/2">
+<div class="aspect-square rounded-full overflow-hidden p-8 border-[0.5px] border-outline-variant relative">
+<!-- Inner circle for framing -->
+<div class="w-full h-full rounded-full overflow-hidden bg-surface-variant">
+<img alt="Autumn Chestnut Cake" class="w-full h-full object-cover" data-alt="Elegant Mont Blanc chestnut cake resting on a rough-hewn wooden board, surrounded by a few scattered dried autumn leaves, warm side lighting creating long shadows, rustic yet highly refined aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2HaLhcQjrLB0gYTVthe2YTEKnhalY177MuMaWX0r1JlNYNr4ZHcU70r2CXEUdYVW29PtKlgfd5G6yvNU6kLOkuVXslsMB1USoALrQy9k_xy-C1QEQrcxiLMOEmjk8AB6cQkugPdmBnsAXBBv-lYG7KRmQwrmvtQS8xEYVbfPRbh-E_3hWOy0igV31US9C0ygmyvdZTr9WZvd0plsA_HTmtL3ixAsI-Zy-QIqg83V_dqvnzVQJD2xEVdUEf262TX6TQaTB9Hdfxzc"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer JSON Component -->
+<footer class="bg-[#F4F1EA] dark:bg-stone-950 w-full py-32 mt-32 border-t-[0.5px] border-[#E5E2D9] dark:border-stone-800 border-t-[0.5px] border-[#E5E2D9] shadow-none">
+<div class="flex flex-col items-center justify-center gap-8 px-4 text-center">
+<!-- Navigation Links -->
+<nav class="flex flex-wrap justify-center gap-6 font-serif text-[12px] tracking-loose text-stone-400 dark:text-stone-500">
+<a class="text-stone-400 dark:text-stone-600 hover:text-stone-800 dark:hover:text-stone-100 transition-all ease-out duration-300" href="#">配送政策</a>
+<a class="text-stone-400 dark:text-stone-600 hover:text-stone-800 dark:hover:text-stone-100 transition-all ease-out duration-300" href="#">退换说明</a>
+<a class="text-stone-400 dark:text-stone-600 hover:text-stone-800 dark:hover:text-stone-100 transition-all ease-out duration-300" href="#">隐私条款</a>
+<a class="text-stone-400 dark:text-stone-600 hover:text-stone-800 dark:hover:text-stone-100 transition-all ease-out duration-300" href="#">加入我们</a>
+</nav>
+<!-- Copyright -->
+<div class="font-serif text-[12px] tracking-loose text-stone-400 dark:text-stone-500 mt-4">
+                © 2024 艺术蛋糕坊. 精致工艺, 匠心呈现.
+            </div>
+</div>
+</footer>
+</body></html>

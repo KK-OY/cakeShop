@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>L'Art de Gâteau - 购物袋</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#d4c4b7",
+                        "on-surface": "#1c1c18",
+                        "surface-variant": "#e5e2db",
+                        "surface-container": "#f1eee7",
+                        "tertiary-container": "#aeacac",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#5f5e5e",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#e1dfdc",
+                        "surface-dim": "#dcdad3",
+                        "outline": "#82756a",
+                        "primary-fixed-dim": "#f0bd8b",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#636360",
+                        "on-secondary-fixed-variant": "#474744",
+                        "surface-bright": "#fcf9f2",
+                        "on-primary-fixed-variant": "#623f18",
+                        "surface-container-high": "#ebe8e1",
+                        "secondary-fixed": "#e4e2de",
+                        "primary-fixed": "#ffdcbd",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "tertiary-fixed": "#e4e2e1",
+                        "secondary": "#5e5e5c",
+                        "on-primary-fixed": "#2c1600",
+                        "inverse-primary": "#f0bd8b",
+                        "surface-container-low": "#f6f3ec",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1c1c18",
+                        "inverse-on-surface": "#f3f0e9",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "primary-container": "#d4a373",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "primary": "#7d562d",
+                        "secondary-fixed-dim": "#c8c6c3",
+                        "background": "#fcf9f2",
+                        "inverse-surface": "#31312c",
+                        "on-surface-variant": "#50453b",
+                        "surface-container-highest": "#e5e2db",
+                        "surface": "#fcf9f2",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#7d562d",
+                        "on-primary-container": "#5b3912",
+                        "on-tertiary-container": "#414040"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "margin-edge": "64px",
+                        "section-padding": "128px",
+                        "unit": "8px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Noto Serif"],
+                        "body-lg": ["Work Sans"],
+                        "headline-sm": ["Noto Serif"],
+                        "body-md": ["Work Sans"],
+                        "label-sm": ["Work Sans"],
+                        "display-lg": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.8", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #FDFBF7; }
+        .hairline-bottom { border-bottom: 0.5px solid #E5E2D9; }
+        .hairline-top { border-top: 0.5px solid #E5E2D9; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-[#FDFBF7] dark:bg-stone-950/90 backdrop-blur-md text-[#D4A373] sticky top-0 w-full z-50 border-b-[0.5px] border-stone-200 dark:border-stone-800 shadow-[0_4px_40px_-15px_rgba(212,163,115,0.08)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-12 py-8">
+<nav class="hidden md:flex gap-8 font-serif tracking-wider text-sm uppercase">
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">精选系列</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">法式经典</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">品牌美学</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">预订服务</a>
+</nav>
+<div class="text-2xl font-serif italic text-stone-900 dark:text-stone-50">L'Art de Gâteau</div>
+<div class="flex gap-6">
+<a class="text-[#D4A373] border-b border-[#D4A373] pb-1 hover:text-[#D4A373] transition-colors duration-300 opacity-70 transition-opacity" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">account_circle</span>
+</a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow max-w-container-max mx-auto px-gutter w-full py-section-padding">
+<div class="mb-24 text-center">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-4">购物袋</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">您的专属法式甜点选择</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Cart Items -->
+<div class="lg:col-span-8 flex flex-col gap-12">
+<!-- Item 1 -->
+<div class="flex flex-col md:flex-row gap-8 items-center hairline-bottom pb-12">
+<div class="w-full md:w-48 h-48 bg-surface-container rounded-lg overflow-hidden shrink-0 shadow-[0_10px_40px_-15px_rgba(28,28,24,0.05)]">
+<img alt="Le Chocolat Noir" class="w-full h-full object-cover" data-alt="Elegant dark chocolate mousse cake with gold leaf detailing on a minimalist white plate, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-Q5uSh24NfS3LutTtp56-Jv5hZZyaTyf8Wy2sDxaYP6LUBtvWL1G9iWHFE-IPfmG1z-cp6KQ3O1bRElUVxr_5al8u4YvZJ80p4YTdi0pXCjAaiZJRPbTcB7W2hjNU2aVusfvcUBa4z3MqjzfD7Hz8IO7_5luMUuDgGEFpFyIpH62zoETpJRqwy2SwdAvmgNR3qVz3QAYx9iozKoN4N4Wuxg--JTB0y2jXmn99zEKjxVNvd2t0HeoYKC37PSvyySoq0mMJqMVe_6E"/>
+</div>
+<div class="flex-grow flex flex-col md:flex-row justify-between w-full">
+<div class="mb-4 md:mb-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Le Chocolat Noir</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-4 uppercase tracking-widest">黑巧慕斯</p>
+<span class="inline-block bg-surface-container px-3 py-1 font-label-sm text-label-sm text-on-surface-variant">经典款</span>
+</div>
+<div class="flex flex-row md:flex-col justify-between items-end">
+<p class="font-body-lg text-body-lg text-on-surface mb-4">¥ 680</p>
+<div class="flex items-center gap-4 border-b border-outline-variant pb-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="font-body-md text-body-md w-8 text-center">1</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<button class="text-tertiary-container hover:text-error transition-colors absolute md:static top-0 right-0 p-2 md:p-0">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col md:flex-row gap-8 items-center hairline-bottom pb-12">
+<div class="w-full md:w-48 h-48 bg-surface-container rounded-lg overflow-hidden shrink-0 shadow-[0_10px_40px_-15px_rgba(28,28,24,0.05)]">
+<img alt="Fraise Royale" class="w-full h-full object-cover" data-alt="Delicate strawberry tart with vanilla cream and fresh berries, elegant presentation on a stone surface, natural window light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvR1jk_wqMHpN7sI5sKFuDipIW9NIg5EDqh4KReM73KhDIbGVyF-Jp1KhypfAPYYFx14pncFhFmZBkbwzxj-LSG3b1NAD80HipTa__1vKZXxCc8-IrdpjKrK0yanxJ-WfSDYkaNXIir2PCoE6rfbnTEQ_uwRNAlY3X-6HiCUXzfbD0IFsphFvWlF2IJOdlvNshLjBVMhKEtTztwWfGNLF0rTeecRW8OOjDvO8cQPqrJWRZdOA7yext0hAEpseGz_tUBeYq_a2NrXo"/>
+</div>
+<div class="flex-grow flex flex-col md:flex-row justify-between w-full">
+<div class="mb-4 md:mb-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Fraise Royale</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-4 uppercase tracking-widest">皇家草莓挞</p>
+<span class="inline-block bg-surface-container px-3 py-1 font-label-sm text-label-sm text-on-surface-variant">季节限定</span>
+</div>
+<div class="flex flex-row md:flex-col justify-between items-end">
+<p class="font-body-lg text-body-lg text-on-surface mb-4">¥ 520</p>
+<div class="flex items-center gap-4 border-b border-outline-variant pb-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="font-body-md text-body-md w-8 text-center">2</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<button class="text-tertiary-container hover:text-error transition-colors absolute md:static top-0 right-0 p-2 md:p-0">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+</div>
+<!-- Order Summary -->
+<div class="lg:col-span-4 mt-12 lg:mt-0">
+<div class="bg-surface-container-low p-8 rounded-xl shadow-[0_20px_60px_-15px_rgba(28,28,24,0.05)] sticky top-32">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8">订单摘要</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>商品总额</span>
+<span>¥ 1,720</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>配送费</span>
+<span>免运费</span>
+</div>
+</div>
+<div class="hairline-top pt-8 mb-8">
+<div class="flex justify-between items-end">
+<span class="font-body-lg text-body-lg text-on-surface">总计</span>
+<span class="font-headline-md text-headline-md text-on-surface">¥ 1,720</span>
+</div>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container font-label-sm text-label-sm tracking-widest uppercase py-4 rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300">
+                        前往结账
+                    </button>
+<p class="font-label-sm text-label-sm text-center text-on-surface-variant mt-6 uppercase tracking-widest opacity-60">
+                        安全支付保障
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#F4F1EA] dark:bg-stone-900 w-full mt-32 border-t-[0.5px] border-stone-300 dark:border-stone-800">
+<div class="flex flex-col items-center gap-12 max-w-7xl mx-auto px-8 py-20 font-serif text-xs tracking-[0.2em] uppercase text-[#D4A373]">
+<div class="text-lg font-serif text-stone-800 dark:text-stone-200">L'Art de Gâteau</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#D4A373] underline-offset-4 hover:underline" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#D4A373] underline-offset-4 hover:underline" href="#">Shipping Info</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#D4A373] underline-offset-4 hover:underline" href="#">Store Locator</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#D4A373] underline-offset-4 hover:underline" href="#">Contact</a>
+</div>
+<div class="text-stone-500 dark:text-stone-500 text-center">
+                © 2024 L'Art de Gâteau. Crafted for the discerning palate.
+            </div>
+</div>
+</footer>
+</body></html>

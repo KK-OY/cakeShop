@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>联系我们 - LUMière Patisserie</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#7d562d",
+                    "primary-fixed": "#ffdcbd",
+                    "surface-container-high": "#ebe8e1",
+                    "primary-container": "#d4a373",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#d4c4b7",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#31312c",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#636360",
+                    "inverse-primary": "#f0bd8b",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "secondary-fixed-dim": "#c8c6c3",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "primary-fixed-dim": "#f0bd8b",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e5e2db",
+                    "surface-bright": "#fcf9f2",
+                    "on-background": "#1c1c18",
+                    "tertiary": "#5f5e5e",
+                    "on-secondary-fixed": "#1b1c1a",
+                    "on-primary-fixed": "#2c1600",
+                    "surface-container-low": "#f6f3ec",
+                    "background": "#fcf9f2",
+                    "on-secondary-fixed-variant": "#474744",
+                    "surface": "#fcf9f2",
+                    "secondary": "#5e5e5c",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#f1eee7",
+                    "surface-tint": "#7d562d",
+                    "outline": "#82756a",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "surface-dim": "#dcdad3",
+                    "on-tertiary-container": "#414040",
+                    "secondary-fixed": "#e4e2de",
+                    "on-primary-container": "#5b3912",
+                    "tertiary-fixed": "#e4e2e1",
+                    "surface-variant": "#e5e2db",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#50453b",
+                    "on-primary-fixed-variant": "#623f18",
+                    "tertiary-container": "#aeacac",
+                    "secondary-container": "#e1dfdc",
+                    "on-surface": "#1c1c18",
+                    "inverse-on-surface": "#f3f0e9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-padding": "128px",
+                    "margin-edge": "64px",
+                    "gutter": "32px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Work Sans", "sans-serif"],
+                    "body-lg": ["Work Sans", "sans-serif"],
+                    "headline-sm": ["Noto Serif SC", "serif"],
+                    "display-lg": ["Noto Serif SC", "serif"],
+                    "headline-md": ["Noto Serif SC", "serif"],
+                    "body-md": ["Work Sans", "sans-serif"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                    "body-lg": ["18px", { "lineHeight": "1.8", "fontWeight": "400" }],
+                    "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                    "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                    "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                    "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .font-serif { font-family: 'Noto Serif SC', serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pt-20">
+<!-- TopNavBar Shared Component -->
+<nav class="fixed top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800 flat no shadows">
+<div class="flex justify-between items-center h-20 px-8 md:px-16 w-full max-w-[1440px] mx-auto">
+<!-- Brand Logo -->
+<div class="font-serif text-2xl tracking-tighter text-stone-800 dark:text-stone-100" style="">KKCake</div>
+<!-- Navigation Links -->
+<div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors" href="#" style="">精品蛋糕</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors" href="#" style="">关于我们</a>
+<a class="text-stone-900 dark:text-white border-b border-stone-800 dark:border-stone-100 pb-1" href="#" style="">联系我们</a>
+</div>
+<!-- Trailing Icons -->
+<div class="flex gap-4 items-center">
+<button class="text-[#D4A373] hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150" style="">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0;">shopping_bag</span>
+</button>
+<button class="text-[#D4A373] hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150" style="">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0;">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-6 md:px-margin-edge py-16 md:py-section-padding">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mt-16 md:mt-24">
+<!-- Left Column: Brand Info -->
+<div class="md:col-span-5 flex flex-col space-y-16">
+<div>
+<h1 class="font-display-lg text-display-lg text-on-background mb-6" style="">静谧相遇。</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant w-4/5" style="">
+                        无论是预定专属的甜点时刻，还是分享您的品鉴体验，我们都期待聆听您的声音。
+                    </p>
+</div>
+<div class="space-y-12">
+<!-- Address -->
+<div class="border-t-[0.5px] border-outline-variant pt-6">
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-4" style="">地址</h3>
+<p class="font-headline-sm text-headline-sm text-on-background" style="">
+                            上海市徐汇区<br>
+                            衡山路 198 号<br>
+                            LUMière 艺境
+                        </p>
+</div>
+<!-- Phone -->
+<div class="border-t-[0.5px] border-outline-variant pt-6">
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-4" style="">服务电话</h3>
+<p class="font-headline-sm text-headline-sm text-on-background" style="">
+                            +86 21 6888 9999
+                        </p>
+</div>
+<!-- Hours -->
+<div class="border-t-[0.5px] border-outline-variant pt-6">
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-4" style="">工作时间</h3>
+<div class="font-body-md text-body-md text-on-background flex flex-col space-y-2">
+<div class="flex justify-between w-64">
+<span class="text-on-surface-variant" style="">周二 - 周日</span>
+<span class="" style="">10:00 - 20:00</span>
+</div>
+<div class="flex justify-between w-64">
+<span class="text-on-surface-variant" style="">周一</span>
+<span class="" style="">店休</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Divider (Visual only for larger screens) -->
+<div class="hidden md:block md:col-span-1"></div>
+<!-- Right Column: Form -->
+<div class="md:col-span-6 mt-16 md:mt-0 pt-8 md:pt-0">
+<form class="flex flex-col space-y-12 w-full max-w-lg">
+<div class="relative group">
+<label class="font-label-sm text-label-sm text-on-surface-variant tracking-widest block mb-2 transition-colors group-focus-within:text-primary" for="name" style="">阁下姓名</label>
+<input class="w-full bg-transparent border-0 border-b-[0.5px] border-outline-variant rounded-none px-0 py-3 font-body-md text-on-background focus:ring-0 focus:border-on-background transition-colors placeholder-on-surface-variant/30" id="name" name="name" placeholder="请填写您的名字" type="text">
+</div>
+<div class="relative group">
+<label class="font-label-sm text-label-sm text-on-surface-variant tracking-widest block mb-2 transition-colors group-focus-within:text-primary" for="contact" style="">联系方式</label>
+<input class="w-full bg-transparent border-0 border-b-[0.5px] border-outline-variant rounded-none px-0 py-3 font-body-md text-on-background focus:ring-0 focus:border-on-background transition-colors placeholder-on-surface-variant/30" id="contact" name="contact" placeholder="电话号码或电子邮箱" type="text">
+</div>
+<div class="relative group">
+<label class="font-label-sm text-label-sm text-on-surface-variant tracking-widest block mb-2 transition-colors group-focus-within:text-primary" for="message" style="">留言内容</label>
+<textarea class="w-full bg-transparent border-0 border-b-[0.5px] border-outline-variant rounded-none px-0 py-3 font-body-md text-on-background focus:ring-0 focus:border-on-background transition-colors resize-none placeholder-on-surface-variant/30" id="message" name="message" placeholder="请简述您的需求或期待..." rows="4"></textarea>
+</div>
+<div class="pt-8">
+<button class="bg-primary text-on-primary font-label-sm text-label-sm tracking-[0.2em] px-12 py-5 hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 w-full sm:w-auto" type="button" style="">
+                            发送留言
+                        </button>
+</div>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer Shared Component -->
+<footer class="w-full mt-32 bg-[#F4F1EA] dark:bg-stone-900 border-t-[0.5px] border-[#E5E2D9] dark:border-stone-800 flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-center py-16 px-8 md:px-16 w-full gap-8">
+<!-- Footer Logo -->
+<div class="font-serif italic text-lg text-stone-700 dark:text-stone-300" style="">
+                LUMière Patisserie
+            </div>
+<!-- Footer Links -->
+<div class="flex gap-6 items-center">
+<a class="font-serif text-xs leading-loose tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 opacity-80 hover:opacity-100" href="#" style="">隐私政策</a>
+<a class="font-serif text-xs leading-loose tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 opacity-80 hover:opacity-100" href="#" style="">服务条款</a>
+<a class="font-serif text-xs leading-loose tracking-wider text-stone-500 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300 opacity-80 hover:opacity-100" href="#" style="">配送说明</a>
+</div>
+<!-- Copyright -->
+<div class="font-serif text-xs leading-loose tracking-wider text-[#D4A373]" style="">
+                © 2024 LUMière Patisserie. 艺境甜点 版权所有
+            </div>
+</div>
+</footer>
+</body></html>

@@ -102,28 +102,36 @@
     </style>
 </head>
 <body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
-<!-- TopNavBar -->
-<header class="bg-[#FDFBF7] dark:bg-stone-950/90 backdrop-blur-md text-[#D4A373] sticky top-0 w-full z-50 border-b-[0.5px] border-stone-200 dark:border-stone-800 shadow-[0_4px_40px_-15px_rgba(212,163,115,0.08)]">
-<div class="flex justify-between items-center max-w-7xl mx-auto px-12 py-8">
-<nav class="hidden md:flex gap-8 font-serif tracking-wider text-sm uppercase">
-<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">精选系列</a>
-<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">法式经典</a>
-<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">品牌美学</a>
-<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">预订服务</a>
-</nav>
-<div class="text-2xl font-serif italic text-stone-900 dark:text-stone-50">L'Art de Gâteau</div>
-<div class="flex gap-6">
-<a class="text-[#D4A373] border-b border-[#D4A373] pb-1 hover:text-[#D4A373] transition-colors duration-300 opacity-70 transition-opacity" href="#">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
-</a>
-<a class="text-stone-600 dark:text-stone-400 hover:text-[#D4A373] transition-colors duration-300" href="#">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">account_circle</span>
-</a>
-</div>
-</div>
+<!-- Unified TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800 transition-all duration-300">
+    <div class="flex justify-between items-center h-16 px-8 md:px-16 w-full max-w-[1440px] mx-auto relative">
+        <!-- Left Links -->
+        <div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+            <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_1/code.html">品牌故事</a>
+            <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_3/code.html">精品蛋糕</a>
+        </div>
+        
+        <!-- Center Logo -->
+        <a class="absolute left-1/2 -translate-x-1/2 font-serif text-2xl tracking-[0.2em] text-stone-800 dark:text-stone-100 uppercase cursor-pointer" href="../_3/code.html">
+            KKCake
+        </a>
+
+        <!-- Right Links & Icons -->
+        <div class="flex gap-8 items-center">
+            <div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+                <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_1/code.html">关于我们</a>
+                <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_2/code.html">联系我们</a>
+            </div>
+            <div class="flex gap-6 items-center text-[#D4A373]">
+                <button class="hover:opacity-70 transition-opacity"><span class="material-symbols-outlined">search</span></button>
+                <a class="hover:opacity-70 transition-opacity cursor-pointer" href="../_8/code.html"><span class="material-symbols-outlined">shopping_bag</span></a>
+                <a class="hover:opacity-70 transition-opacity cursor-pointer" href="../_10/code.html"><span class="material-symbols-outlined">person</span></a>
+            </div>
+        </div>
+    </div>
 </header>
 <!-- Main Content -->
-<main class="flex-grow max-w-container-max mx-auto px-gutter w-full py-section-padding">
+<main class="flex-grow max-w-container-max mx-auto px-gutter w-full pt-24 pb-section-padding">
 <div class="mb-24 text-center">
 <h1 class="font-display-lg text-display-lg text-on-surface mb-4">购物袋</h1>
 <p class="font-body-md text-body-md text-on-surface-variant">您的专属法式甜点选择</p>

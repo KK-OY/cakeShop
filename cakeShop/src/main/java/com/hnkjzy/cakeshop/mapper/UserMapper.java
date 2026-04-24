@@ -25,7 +25,10 @@ public interface UserMapper {
     @Select("select * from users where id = #{id}")
     User findById(@Param("id") Integer id);
 
-    @Update("update users set password = #{password}, phone = #{phone}, address = #{address} where id = #{id}")
+    /**
+     * 动态修改用户信息
+     * 对应 UserMapper.xml 中的配置
+     */
     int updateInfo(User user);
 
     @Update("update users set balance = balance + #{amount} where id = #{id}")

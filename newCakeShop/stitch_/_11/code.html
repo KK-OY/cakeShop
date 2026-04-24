@@ -106,8 +106,35 @@
     </style>
 </head>
 <body class="bg-background text-on-surface font-body-md antialiased min-h-screen">
-<!-- Note: TopNavBar and Footer are intentionally suppressed on this transactional page to prioritize focus on the recovery task. -->
-<main class="min-h-screen w-full flex flex-col lg:flex-row">
+<!-- Unified TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800 transition-all duration-300">
+    <div class="flex justify-between items-center h-16 px-8 md:px-16 w-full max-w-[1440px] mx-auto relative">
+        <!-- Left Links -->
+        <div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+            <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_1/code.html">品牌故事</a>
+            <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_3/code.html">精品蛋糕</a>
+        </div>
+        
+        <!-- Center Logo -->
+        <a class="absolute left-1/2 -translate-x-1/2 font-serif text-2xl tracking-[0.2em] text-stone-800 dark:text-stone-100 uppercase cursor-pointer" href="../_3/code.html">
+            KKCake
+        </a>
+
+        <!-- Right Links & Icons -->
+        <div class="flex gap-8 items-center">
+            <div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+                <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_1/code.html">关于我们</a>
+                <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_2/code.html">联系我们</a>
+            </div>
+            <div class="flex gap-6 items-center text-[#D4A373]">
+                <button class="hover:opacity-70 transition-opacity"><span class="material-symbols-outlined">search</span></button>
+                <a class="hover:opacity-70 transition-opacity cursor-pointer" href="../_8/code.html"><span class="material-symbols-outlined">shopping_bag</span></a>
+                <a class="hover:opacity-70 transition-opacity cursor-pointer" href="../_10/code.html"><span class="material-symbols-outlined">person</span></a>
+            </div>
+        </div>
+    </div>
+</header>
+<main class="min-h-screen w-full flex flex-col lg:flex-row pt-24">
 <!-- Left Side: Editorial Image Canvas -->
 <div class="hidden lg:block lg:w-5/12 relative bg-surface-container-highest">
 <img alt="High-end cake detail" class="absolute inset-0 w-full h-full object-cover opacity-90" data-alt="Macro photography of a minimalist white fondant cake with subtle gold leaf accents against a pale cream background, soft natural lighting, high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrLwJNRSP4sLAzL9uBlaDDLwaF59O0nj8shuzO8NUQqv2c86N81fGuQRJQV-LCjs_5EuaoGdm8aXzrvt9_74xaaHaoeLMSWH_hkG1U_0f6DVjUfPixz0cwyiNOXcVXsKqIDLJ-dgqUJdleVmndHwEmtOQF1F7za8hxBCCGwnk_ks3EsdYrZmvqjNLalMEKGWVZj_p6-dQ8uybHOFqxV89y2HyjfG9yaFD6g-bvhvzou8OlPN6wfos3Tb90cTE_OXCILUO_9HWBaFM"/>

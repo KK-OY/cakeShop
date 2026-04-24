@@ -97,31 +97,36 @@
     </style>
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
-<!-- TopNavBar -->
-<header class="bg-[#F4F1EA] dark:bg-stone-900 border-b border-[#E5E2D9] dark:border-stone-800 w-full z-50">
-<div class="flex justify-between items-center w-full px-8 py-6 max-w-[1440px] mx-auto">
-<!-- Brand Logo -->
-<a class="text-2xl font-light italic text-stone-900 dark:text-stone-50 font-display-lg text-display-lg" href="#" style="font-size: 24px;">L'Art du Gâteau</a>
-<!-- Navigation Links -->
-<nav class="hidden md:flex items-center gap-8 font-noto-serif tracking-wide text-stone-800 dark:text-stone-100 font-body-md text-body-md">
-<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 transition-colors" href="#" style="">蛋糕精选</a>
-<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 transition-colors" href="#" style="">季节限定</a>
-<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 transition-colors" href="#" style=""><br></a>
-<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 transition-colors" href="#" style=""><br></a>
-</nav>
-<!-- Trailing Icons -->
-<div class="flex items-center gap-6 text-[#D4A373]">
-<button class="hover:opacity-70 transition-opacity duration-300" style="">
-<span class="material-symbols-outlined" data-icon="shopping_bag" style="">shopping_bag</span>
-</button>
-<button class="text-[#D4A373] border-b border-[#D4A373] pb-1 hover:opacity-70 transition-opacity duration-300 active:opacity-50 duration-200" style="">
-<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: &quot;FILL&quot; 1;">person</span>
-</button>
-</div>
-</div>
+<!-- Unified TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800 transition-all duration-300">
+    <div class="flex justify-between items-center h-16 px-8 md:px-16 w-full max-w-[1440px] mx-auto relative">
+        <!-- Left Links -->
+        <div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+            <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_1/code.html">品牌故事</a>
+            <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_3/code.html">精品蛋糕</a>
+        </div>
+        
+        <!-- Center Logo -->
+        <a class="absolute left-1/2 -translate-x-1/2 font-serif text-2xl tracking-[0.2em] text-stone-800 dark:text-stone-100 uppercase cursor-pointer" href="../_3/code.html">
+            KKCake
+        </a>
+
+        <!-- Right Links & Icons -->
+        <div class="flex gap-8 items-center">
+            <div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+                <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_1/code.html">关于我们</a>
+                <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_2/code.html">联系我们</a>
+            </div>
+            <div class="flex gap-6 items-center text-[#D4A373]">
+                <button class="hover:opacity-70 transition-opacity"><span class="material-symbols-outlined">search</span></button>
+                <a class="hover:opacity-70 transition-opacity cursor-pointer" href="../_8/code.html"><span class="material-symbols-outlined">shopping_bag</span></a>
+                <a class="hover:opacity-70 transition-opacity cursor-pointer" href="../_10/code.html"><span class="material-symbols-outlined">person</span></a>
+            </div>
+        </div>
+    </div>
 </header>
 <!-- Main Content -->
-<main class="flex-grow flex flex-col items-center w-full max-w-container-max mx-auto px-gutter pt-margin-edge pb-section-padding">
+<main class="flex-grow flex flex-col items-center w-full max-w-container-max mx-auto px-gutter pt-24 pb-section-padding">
 <!-- Page Header -->
 <div class="w-full text-center mb-12">
 <h1 class="font-display-lg text-display-lg text-on-surface mb-4" style="">我的订单</h1>

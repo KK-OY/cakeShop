@@ -164,42 +164,36 @@
     </style>
 </head>
 <body class="bg-background text-on-background antialiased">
-<!-- TopNavBar -->
-<nav class="fixed top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800">
-<div class="flex justify-between items-center h-20 px-8 md:px-16 w-full max-w-[1440px] mx-auto">
-<!-- Logo -->
-<div class="font-serif text-2xl tracking-tighter text-stone-800 dark:text-stone-100" style="">KK Cake</div>
-<!-- Navigation Links (Web) -->
-<ul class="hidden md:flex gap-12 items-center font-serif tracking-widest text-sm">
-<li class="" style="">
-<a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150" href="#" style="">
-                        精品蛋糕
-                    </a>
-</li>
-<li class="" style="">
-<a class="text-stone-900 dark:text-white border-b border-stone-800 dark:border-stone-100 pb-1 scale-95 active:duration-150" href="#" style="">
-                        关于我们
-                    </a>
-</li>
-<li class="" style="">
-<a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150" href="#" style="">
-                        联系我们
-                    </a>
-</li>
-</ul>
-<!-- Trailing Icons -->
-<div class="flex gap-6 items-center text-[#D4A373]">
-<button class="hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150" style="">
-<span class="material-symbols-outlined" style="">shopping_bag</span>
-</button>
-<button class="hover:opacity-70 transition-opacity duration-300 scale-95 active:duration-150" style="">
-<span class="material-symbols-outlined" style="">person</span>
-</button>
-</div>
-</div>
-</nav>
+<!-- Unified TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950 border-b-[0.5px] border-[#E5E2D9] dark:border-stone-800 transition-all duration-300">
+    <div class="flex justify-between items-center h-16 px-8 md:px-16 w-full max-w-[1440px] mx-auto relative">
+        <!-- Left Links -->
+        <div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+            <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_1/code.html">品牌故事</a>
+            <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_3/code.html">精品蛋糕</a>
+        </div>
+        
+        <!-- Center Logo -->
+        <a class="absolute left-1/2 -translate-x-1/2 font-serif text-2xl tracking-[0.2em] text-stone-800 dark:text-stone-100 uppercase cursor-pointer" href="../_3/code.html">
+            KKCake
+        </a>
+
+        <!-- Right Links & Icons -->
+        <div class="flex gap-8 items-center">
+            <div class="hidden md:flex gap-8 items-center font-serif tracking-widest text-sm">
+                <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_1/code.html">关于我们</a>
+                <a class="text-stone-500 dark:text-stone-400 hover:text-stone-800 dark:hover:text-stone-200 transition-colors uppercase cursor-pointer" href="../_2/code.html">联系我们</a>
+            </div>
+            <div class="flex gap-6 items-center text-[#D4A373]">
+                <button class="hover:opacity-70 transition-opacity"><span class="material-symbols-outlined">search</span></button>
+                <a class="hover:opacity-70 transition-opacity cursor-pointer" href="../_8/code.html"><span class="material-symbols-outlined">shopping_bag</span></a>
+                <a class="hover:opacity-70 transition-opacity cursor-pointer" href="../_10/code.html"><span class="material-symbols-outlined">person</span></a>
+            </div>
+        </div>
+    </div>
+</header>
 <!-- Main Content -->
-<main class="pt-32 pb-section-padding">
+<main class="pt-24 pb-section-padding">
 <!-- Hero Editorial Section -->
 <section class="max-w-container-max mx-auto px-8 md:px-gutter mb-section-padding">
 <div class="flex flex-col items-center text-center mb-16">
